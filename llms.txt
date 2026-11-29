@@ -1,26 +1,25 @@
 # Montvel Constructora
 
-> Constructora en Quito, Ecuador. Obra nueva, remodelaciones, ampliaciones y racks selectivos a medida para bodegas. Presupuesto por WhatsApp o correo.
+> Diseño, planificación y construcción industrial y doméstica en Quito, Ecuador. Seis especialidades técnicas en un solo equipo. Cotización por WhatsApp o correo.
 
-Zona de atención: Quito y el valle de Pichincha. Contacto preferido: WhatsApp. No hay formulario web de envío (solo WhatsApp y mailto). Email: contacto@montvelconstructora.com. Ciudad fija en copy y SEO: Quito.
+Zona: Quito y valle de Pichincha. Contacto preferido: WhatsApp. Sin formulario web de envío. Email: contacto@montvelconstructora.com. Lema: Construimos hacia arriba.
 
 ## Páginas y secciones
 
-- [Inicio (hero)](https://moneymakershorts7-bit.github.io/web_montvelconstructora/#inicio): Propuesta de valor y CTAs de presupuesto
-- [Servicios](https://moneymakershorts7-bit.github.io/web_montvelconstructora/#servicios): Obra nueva, remodelaciones, ampliaciones y reparaciones
-- [Racks](https://moneymakershorts7-bit.github.io/web_montvelconstructora/#racks): Racks selectivos a medida con cálculo sísmico NEC
-- [Proceso](https://moneymakershorts7-bit.github.io/web_montvelconstructora/#proceso): Consulta → visita → presupuesto escrito → ejecución
-- [Proyectos](https://moneymakershorts7-bit.github.io/web_montvelconstructora/#obras): Galería de obras en Quito
-- [Preguntas frecuentes](https://moneymakershorts7-bit.github.io/web_montvelconstructora/#faq): Zonas, presupuesto y racks
+- [Inicio](https://moneymakershorts7-bit.github.io/web_montvelconstructora/#inicio): Hero y CTAs de cotización
+- [Servicios](https://moneymakershorts7-bit.github.io/web_montvelconstructora/#servicios): Metalmecánica, andenes, electricidad, telecomunicaciones, ingeniería civil, arquitectura
+- [Industrial](https://moneymakershorts7-bit.github.io/web_montvelconstructora/#racks): Racks, andenes y metalmecánica
+- [Proceso](https://moneymakershorts7-bit.github.io/web_montvelconstructora/#proceso): Consulta → visita → presupuesto → ejecución
+- [Proyectos](https://moneymakershorts7-bit.github.io/web_montvelconstructora/#obras): Galería de obras
+- [Preguntas](https://moneymakershorts7-bit.github.io/web_montvelconstructora/#faq): Zonas, cotización, racks, arquitectura
 - [Contacto](https://moneymakershorts7-bit.github.io/web_montvelconstructora/#contacto): WhatsApp, correo y ubicación
 
 ## Recursos del sitio
 
-- [Sitio completo](https://moneymakershorts7-bit.github.io/web_montvelconstructora/): Landing principal
-- [AGENTS.md](https://github.com/moneymakershorts7-bit/web_montvelconstructora/blob/main/AGENTS.md): Reglas de producto y checklist para agentes
+- [Sitio](https://moneymakershorts7-bit.github.io/web_montvelconstructora/): Landing principal
+- [AGENTS.md](https://github.com/moneymakershorts7-bit/web_montvelconstructora/blob/main/AGENTS.md): Reglas para agentes
 - [Repositorio](https://github.com/moneymakershorts7-bit/web_montvelconstructora): Código fuente
 
 ## Optional
 
-- [Schema.org GeneralContractor (en index)](https://moneymakershorts7-bit.github.io/web_montvelconstructora/): Datos estructurados de la empresa
-- [Lighthouse: auditoría llms.txt](https://developer.chrome.com/docs/lighthouse/agentic-browsing/llms-txt): Criterios de la auditoría Agentic Browsing
+- [Schema.org GeneralContractor](https://moneymakershorts7-bit.github.io/web_montvelconstructora/): Datos estructurados
