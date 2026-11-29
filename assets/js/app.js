@@ -1,5 +1,5 @@
 /**
- * app.js — Datos de empresa + menú accesible (Montvel)
+ * app.js — Empresa, menú, tema claro/oscuro (Montvel)
  */
 var COMPANY = {
   name: "Montvel Constructora",
@@ -13,6 +13,41 @@ var COMPANY = {
 };
 
 (function () {
+  /* ——— Theme ——— */
+  var THEME_KEY = "mv-theme";
+  function getTheme() {
+    var t = document.documentElement.getAttribute("data-theme");
+    return t === "light" ? "light" : "dark";
+  }
+  function applyTheme(theme) {
+    if (theme !== "light" && theme !== "dark") theme = "dark";
+    document.documentElement.setAttribute("data-theme", theme);
+    try { localStorage.setItem(THEME_KEY, theme); } catch (e) {}
+    var meta = document.getElementById("theme-color-meta");
+    if (meta) meta.setAttribute("content", theme === "light" ? "#F2F2F2" : "#333333");
+    var btn = document.getElementById("theme-toggle");
+    if (btn) {
+      var next = theme === "dark" ? "claro" : "oscuro";
+      btn.setAttribute("aria-label", "Cambiar a modo " + next);
+      btn.setAttribute("title", "Modo " + (theme === "dark" ? "oscuro" : "claro") + " · clic para cambiar");
+    }
+  }
+  function toggleTheme() {
+    applyTheme(getTheme() === "dark" ? "light" : "dark");
+  }
+  if (!document.documentElement.getAttribute("data-theme")) {
+    var saved = null;
+    try { saved = localStorage.getItem(THEME_KEY); } catch (e) {}
+    if (!saved) {
+      saved = window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+    }
+    applyTheme(saved);
+  } else {
+    applyTheme(getTheme());
+  }
+  var themeBtn = document.getElementById("theme-toggle");
+  if (themeBtn) themeBtn.addEventListener("click", toggleTheme);
+
   document.querySelectorAll("[data-c]").forEach(function (el) {
     var prop = el.getAttribute("data-c");
     if (COMPANY[prop] !== undefined) el.textContent = COMPANY[prop];
