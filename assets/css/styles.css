@@ -88,10 +88,10 @@ img,svg{max-width:100%}
 .skip:focus,.skip:focus-visible{left:8px}
 
 #bgfb{position:fixed;inset:0;z-index:0;display:none;background-image:linear-gradient(rgba(255,208,11,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,208,11,.06) 1px,transparent 1px);background-size:48px 48px}
-#bg3d{position:fixed;inset:0;width:100%;height:100%;z-index:0;display:block;pointer-events:none}
+#bg3d{position:fixed;inset:0;width:100%;height:100%;z-index:0;display:block;pointer-events:none;background:var(--mv-charcoal)}
 body.no3d #bg3d{display:none}
 body.no3d #bgfb{display:block}
-[data-theme="light"] #bg3d{opacity:.45}
+[data-theme="light"] #bg3d{opacity:1}
 main,footer{position:relative;z-index:1}
 
 .top{position:fixed;top:0;left:0;right:0;height:var(--nav);z-index:50;background:var(--nav-bg);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--nav-line);color:var(--nav-fg)}
@@ -236,8 +236,8 @@ section{position:relative}
   .gal-grid{grid-template-columns:1fr}
 }
 @media (max-width:767px){
-  #bg3d{opacity:.4}
-  [data-theme="light"] #bg3d{opacity:.25}
+  #bg3d{opacity:.7}
+  [data-theme="light"] #bg3d{opacity:.7}
   .hero::before,.racks::before{background:rgba(51,51,51,.7)}
 }
 @media (max-width:560px){
@@ -258,3 +258,7 @@ section{position:relative}
 }
 
 ::selection{background:var(--mv-yellow);color:var(--mv-charcoal)}
+
+/* ── Three.js canvas visible through hero + racks ───────────────── */
+.hero.dark,
+.racks.dark{background:transparent}
